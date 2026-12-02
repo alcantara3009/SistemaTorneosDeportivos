@@ -144,6 +144,7 @@ public class JugadorView {
                 new PropertyValueFactory<>("idJugador")
         );
 
+
         TableColumn<Jugador, String> columnaNombre =
                 new TableColumn<>("Nombre");
 
@@ -169,7 +170,7 @@ public class JugadorView {
                 new TableColumn<>("ID Equipo");
 
         columnaEquipo.setCellValueFactory(
-                new PropertyValueFactory<>("idEquipo")
+                new PropertyValueFactory<>("nombreEquipo")
         );
 
         tablaJugadores.getColumns().addAll(

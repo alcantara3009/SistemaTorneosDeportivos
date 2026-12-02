@@ -7,6 +7,7 @@ public class Jugador {
     private String nombre;
     private int numeroCamiseta;
     private String posicion;
+    private String nombreEquipo;
 
     public Jugador(int idJugador, int idEquipo, String nombre, int numeroCamiseta, String posicion) {
         this.idJugador = idJugador;
@@ -15,6 +16,17 @@ public class Jugador {
         this.numeroCamiseta = numeroCamiseta;
         this.posicion = posicion;
     }
+
+    public Jugador(int idJugador, int idEquipo, String nombre, int numeroCamiseta, String posicion, String nombreEquipo) {
+        this.idJugador = idJugador;
+        this.idEquipo = idEquipo;
+        this.nombre = nombre;
+        this.numeroCamiseta = numeroCamiseta;
+        this.posicion = posicion;
+        this.nombreEquipo = nombreEquipo;
+    }
+
+
 
     public int getIdJugador() {
         return idJugador;
@@ -54,5 +66,13 @@ public class Jugador {
 
     public void setPosicion(String posicion) {
         this.posicion = posicion;
+    }
+
+    public String getNombreEquipo() {
+        return nombreEquipo;
+    }
+
+    public void setNombreEquipo(String nombreEquipo) {
+        this.nombreEquipo = nombreEquipo;
     }
 }

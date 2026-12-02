@@ -48,7 +48,8 @@ public class JugadorDAO {
 
         List<Jugador> jugadores = new ArrayList<>();
 
-        String sql = "SELECT * FROM jugador";
+        String sql = "select j.*,e.nombre as nombre_equipo from jugador j\n" +
+                "join equipo e on j.id_equipo = e.id_equipo;";
 
         try {
             Connection conexion = ConexionBD.obtenerConexion();
@@ -64,7 +65,8 @@ public class JugadorDAO {
                             resultado.getInt("id_equipo"),
                             resultado.getString("nombre"),
                             resultado.getInt("numero_camiseta"),
-                            resultado.getString("posicion")
+                            resultado.getString("posicion"),
+                            resultado.getString("nombre_equipo")
                     );
 
                     jugadores.add(jugador);
